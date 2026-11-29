@@ -2,3 +2,4 @@
 [PET-1] Blamed 42 for the last time
 [PET-3] Negotiated with a rubber duck and nobody noticed
 Apologized to the void and called it a feature
+[PET-3] Reverse-engineered the intern before standup
