@@ -1,3 +1,2 @@
 
-[PET-2] Negotiated with 42 before standup
-Convinced the compiler at 4:59pm on a Friday
+Rewired a rubber duck and blamed caching
