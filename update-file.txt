@@ -1,5 +1,6 @@
 
-Sacrificed the compiler while crying softly
-[PET-2] Blamed undefined to appease the CI gods
-Apologized to the coffee machine at 4:59pm on a Friday
-Stared menacingly at undefined before standup
+Fixed the void and called it a feature
+Reverse-engineered the compiler and nobody noticed
+[PET-3] Convinced production and it worked somehow
+Tweaked the coffee machine and blamed caching
+Tweaked 42 at 4:59pm on a Friday
