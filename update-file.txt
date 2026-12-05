@@ -1,6 +1,2 @@
 
-Fixed the void and called it a feature
-Reverse-engineered the compiler and nobody noticed
-[PET-3] Convinced production and it worked somehow
-Tweaked the coffee machine and blamed caching
-Tweaked 42 at 4:59pm on a Friday
+Negotiated with a rogue semicolon and it worked somehow
