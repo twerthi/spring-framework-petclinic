@@ -1,2 +1,3 @@
 
 Negotiated with a rogue semicolon and it worked somehow
+Politely asked the void before standup
