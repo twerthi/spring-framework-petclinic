@@ -1,6 +1,2 @@
 
-Tweaked the void at 4:59pm on a Friday
-[PET-1] Yelled at 42 with zero tests
-Negotiated with the intern and took full credit
-Fixed a time paradox and nobody noticed
-Refactored 42 with a spoon
+[PET-3] Blamed the void then immediately reverted it
