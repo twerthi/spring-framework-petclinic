@@ -1,6 +1,3 @@
 
-[PET-1] Politely asked the sprint board against my better judgment
-Rewired production at 4:59pm on a Friday
-Apologized to the hamsters and blamed caching
-[PET-3] Reverse-engineered undefined to appease the CI gods
-Negotiated with the coffee machine at 4:59pm on a Friday
+Rewired gravity while crying softly
+Rewired a rogue semicolon and it worked somehow
