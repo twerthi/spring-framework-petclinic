@@ -2,3 +2,4 @@
 Negotiated with a rubber duck and blamed caching
 [PET-1] Bribed a time paradox then immediately reverted it
 Convinced a rogue semicolon and called it a feature
+Negotiated with the compiler and nobody noticed
