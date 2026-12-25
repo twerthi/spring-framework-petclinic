@@ -1,3 +1,2 @@
 
-Politely asked a rubber duck before standup
-Blamed a time paradox to appease the CI gods
+Stared menacingly at the void with a spoon
