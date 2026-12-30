@@ -1,4 +1,2 @@
 
-Sacrificed a time paradox and nobody noticed
-[PET-3] Tweaked the hamsters and blamed caching
-[PET-2] Stared menacingly at the void while crying softly
+Sacrificed the hamsters and blamed caching
