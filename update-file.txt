@@ -3,3 +3,4 @@
 Rewired Schrödinger's bug at 4:59pm on a Friday
 Blamed the void with zero tests
 Rewired Schrödinger's bug before standup
+Sacrificed the hamsters and called it a feature
